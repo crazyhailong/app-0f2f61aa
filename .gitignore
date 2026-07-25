@@ -1,0 +1,6 @@
+# DeerFlow generated-app secrets
+.env
+.env.*
+!.env.example
+.supabase/
+.deerflow/
